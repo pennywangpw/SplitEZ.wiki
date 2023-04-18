@@ -3,6 +3,5 @@
 * CRUD: Comments
 * CRUD: Shopping wish list (feature created by project owner)
 * Create/Edit: Users
-* Bonus *
-* Search
-* thrid party API
+* Bonus: Search
+* Bonus: thrid party API
