@@ -64,7 +64,7 @@
 
 ### Updating Expense
 
-* As a logged in user, I want to be able to edit my task by clicking edit expense button to open a modal to update the expenses.
+* As a logged in user, I want to be able to edit my task by clicking edit expense button to open a modal to update the expense details.
   * When I'm on the `/expense/:id` pages:
     * I can click "Edit" button to make permanent changes to expense I have posted.
       * So that I can fix any errors or update the name of expense and price I make in my expense.
