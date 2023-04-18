@@ -35,100 +35,80 @@
 
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
   * While on any page of the site:
-    * I can log out of my account and be redirected to a page displaying recent FauxTweets.
+    * I can log out of my account and be redirected to landing page.
       * So that I can easily log out to keep my information secure.
 
-## Tasks
+## Expenses
 
-### Create Tasks
+### Create Expense
 
-* As a logged in user, I want to be able to post new Tasks.
-  * When I'm on the `/task/all` page:
-    * I can write and submit a new Tasks.
-      * So that I can keep track of tasks I need to do.
+* As a logged in user, I want to be able to create new expense.
+  * When I'm on the `/expense/all` page:
+    * I can add a new expense by clicking "Add an expense" button to open the modal to create an expense.
+      * So that I can keep track of all the spending I have.
 
-### Viewing Tasks
+### Viewing Expenses
 
-* As a logged in user, I want to be able to view all my tasks.
-  * When I'm on the `/task/all` page:
-    * I can view all posted tasks.
-      * So that I can read and interact with my tasks.
+* As a logged in user, I want to be able to view all my expenses.
+  * When I'm on the `/expense/all` page:
+    * I can view all expenses.
+      * So that I can keep track of all the spending I have and interact with my expenses.
   * When I'm on the `/search` page:
-    * I can view the posted tasks with search keyword.
-      * So that I can read and interact with my tasks.
+    * I can view the expenses with search keyword.
+      * So that I can read and interact with the expenses I am looking for.
  
-* As a logged in user, I want to be able to view a specific task and its associated task information (due date, list).
-  * When I'm on the `/task/:id` page:
-    * I can view the content of the task, as well as the associated due date and list.
-      * So that I can read and interact with the task
+* As a logged in user, I want to be able to view a specific expense and its associated expense information.
+  * When I'm on the `/expense/:id` page:
+    * I can view the detail of the expense.
+      * So that I can read and interact with the expense.
 
-### Updating Task
+### Updating Expense
 
-* As a logged in user, I want to be able to edit my task by clicking task title.
-  * When I'm on the `/task/all`, `/task/:taskId`, or `/list/:listId/:taskId` pages:
-    * I can click "Edit" icon to make permanent changes to task I have posted.
-      * So that I can fix any errors I make in my task.
+* As a logged in user, I want to be able to edit my task by clicking edit expense button.
+  * When I'm on the `/expense/:id` pages:
+    * I can click "Edit" button to make permanent changes to expense I have posted.
+      * So that I can fix any errors or update the name of expense and price I make in my expense.
 
-### Deleting Task
+### Deleting Expense
 
-* As a logged in user, I want to be able to delete my task by clicking a Delete button associated with the task anywhere that task appears.
-  * When I'm on the `/task/all`, `/task/:taskId`, or `/list/:listId/:taskId` pages:
-    * I can click "Delete" to permanently delete a task I have posted.
-      * So that when I realize I don't need to keep track of the task, I can easily remove it.
+* As a logged in user, I want to be able to delete my expense by clicking a Delete button associated with the expense anywhere that expense appears.
+  * When I'm on the `/expense/all` or `/expense/group/:groupid` pages:
+    * I can click "Delete" button to permanently delete a expense I have posted.
+      * So that when I realize I don't need to keep track of the expense, I can easily remove it.
 
 
-## Lists
+## Groups
 
-### Create Lists
+### Create Groups
 
-* As a logged in user, I want to be able to create new list.
-  * When I'm on the `/task/all` page:
-    * I can click on the ADD icon to open a modal to create new list.
-      * So that I can categorize tasks with list.
+* As a logged in user, I want to be able to create new group.
+  * When I'm on the `/expense/all` page:
+    * I can click on the ADD icon to open a modal to create new group.
+      * So that I can categorize expense with group.
 
-### Viewing Lists
+### Viewing Groups
 
-* As a logged in user, I want to be able to view all my lists.
-  * When I'm on the `/task/all` page:
-    * I can view all lists.
-      * So that I can read and interact with my lists.
+* As a logged in user, I want to be able to view all my groups.
+  * When I'm on the `/expense/all` page:
+    * I can view all groups on the left side.
+      * So that I can read and interact with my groups.
 
-* As a logged in user, I want to be able to view a specific list and its associated tasks.
-  * When I'm on the `/list/:id` page:
-    * I can view the content of the list, as well as the associated tasks.
-      * So that I can read and interact with the tasks inside the list
+* As a logged in user, I want to be able to view a specific group and its associated expenses.
+  * When I'm on the `/group/:groupid` page:
+    * I can view the content of the group, as well as the associated expenses.
+      * So that I can read and interact with the expenses inside the group.
 
-### Updating List
+### Updating Group
 
-* As a logged in user, I want to be able to edit my task by clicking task title.
-  * When I'm on the `/task/all` pages:
-    * I can click "Edit" icon to make permanent changes to list I have made.
-      * So that I can update the name of the list.
+* As a logged in user, I want to be able to edit my group by clicking 'Edit' button next to group name in group detail.
+  * When I'm on the `/group/:groupid` pages:
+    * I can click "Edit" button to make permanent changes to group I have made.
+      * So that I can update the name of the group.
 
-### Deleting List
+### Deleting Group
 
-* As a logged in user, I want to be able to delete my list by clicking a Delete button associated with the list anywhere that list appears.
-  * When I'm on the `/task/all` pages:
-    * I can click "Delete" to permanently delete a list I have made.
-      * So that when I realize I don't need list and the tasks inside, I can easily remove it.
+* As a logged in user, I want to be able to delete my list by clicking a Delete button associated with the group anywhere that group appears.
+  * When I'm on the `/group/:groupid` pages:
+    * I can click "Delete" to permanently delete a group I have made.
+      * So that when I realize I don't need group and the expenses inside, I can easily remove it.
 
-## List summary
-
-### Viewing List Summary
-
-* As a logged in user, I want to be able to view summary of my lists.
-  * When I'm on the `/list/:listId` page:
-    * I can view the summary of the list.
-      * So that I can view my list to know total number of tasks and tasks completed.
-
-## Search
-
-### Viewing Tasks
-
-* As a logged in user, I want to be able to view all my tasks.
-  * When I'm on the any page:
-    * redirect to search page after enter the keyword.
-      * So that I can read and interact with my tasks with search keyword.
-  * When I'm on the `/search` page:
-    * I can view the posted tasks with search keyword.
-      * So that I can read and interact with my tasks with search keyword.
