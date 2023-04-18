@@ -89,12 +89,12 @@
 ### Viewing Groups
 
 * As a logged in user, I want to be able to view all my groups.
-  * When I'm on the `/expense/all` page:
+  * When I'm on the `/expense/all` or any page:
     * I can view all groups on the left side.
       * So that I can read and interact with my groups.
 
 * As a logged in user, I want to be able to view a specific group and its associated expenses.
-  * When I'm on the `/group/:groupid` page:
+  * When I'm on the `/group/:groupid` or any page:
     * I can view the content of the group, as well as the associated expenses.
       * So that I can read and interact with the expenses inside the group.
 
