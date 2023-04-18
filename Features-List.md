@@ -1,7 +1,7 @@
-* CRUD: Expenses
-* CRUD: Groups
-* CRUD: Comments
-* CRUD: Shopping wish list (feature created by project owner)
-* Create/Edit: Users
-* Bonus: Search
-* Bonus: thrid party API
+* Expenses(CRUD)
+* Groups(CRUD)
+* Comments(CRUD)
+* Shopping wish list (CRUD)(feature created by project owner)
+* Users(Create/Edit)
+* Search(Bonus)
+* thrid party API(Bonus)
