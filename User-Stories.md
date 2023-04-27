@@ -26,8 +26,8 @@
 
 ### Demo User
 
-* As an unregistered and unauthorized user, I would like an easy to find and clear button on both the `/signup` and `/login` pages to allow me to visit the site as a guest without signing up or logging in.
-  * When I'm on either the `/signup` or `/login` pages:
+* As an unregistered and unauthorized user, I would like an easy to find and clear button on `/login` page to allow me to visit the site as a guest without signing up or logging in.
+  * When I'm on `/login` page:
     * I can click on a Demo User button to log me in and allow me access as a normal user.
       * So that I can test the site's features and functionality without needing to stop and enter credentials.
 
@@ -43,14 +43,14 @@
 ### Create Expense
 
 * As a logged in user, I want to be able to create new expense.
-  * When I'm on the `/expense/all` page:
+  * When I'm on the `/all` page:
     * I can add a new expense by clicking "Add an expense" button to open the modal to create an expense.
       * So that I can keep track of all the spending I have.
 
 ### Viewing Expenses
 
 * As a logged in user, I want to be able to view all my expenses.
-  * When I'm on the `/expense/all` page:
+  * When I'm on the `/all` page:
     * I can view all expenses.
       * So that I can keep track of all the spending I have and interact with my expenses.
   * When I'm on the `/search` page:
@@ -58,21 +58,21 @@
       * So that I can read and interact with the expenses I am looking for.
  
 * As a logged in user, I want to be able to view a specific expense and its associated expense information.
-  * When I'm on the `/expense/:id` page:
+  * When I'm on the `/all` page:
     * I can view the detail of the expense.
       * So that I can read and interact with the expense.
 
 ### Updating Expense
 
 * As a logged in user, I want to be able to edit my task by clicking edit expense button to open a modal to update the expense details.
-  * When I'm on the `/expense/:id` pages:
+  * When I'm on the `/all` pages:
     * I can click "Edit" button to make permanent changes to expense I have posted.
       * So that I can fix any errors or update the name of expense and price I make in my expense.
 
 ### Deleting Expense
 
 * As a logged in user, I want to be able to delete my expense by clicking a Delete button associated with the expense anywhere that expense appears.
-  * When I'm on the `/expense/all` or `/expense/group/:groupid` pages:
+  * When I'm on the `/all` or `/group/:groupid` pages:
     * I can click "Delete" button to permanently delete a expense I have posted.
       * So that when I realize I don't need to keep track of the expense, I can easily remove it.
 
@@ -82,14 +82,14 @@
 ### Create Groups
 
 * As a logged in user, I want to be able to create new group.
-  * When I'm on the `/expense/all` page:
+  * When I'm on the `/all` page:
     * I can click on the ADD icon to open a modal to create new group.
       * So that I can categorize expense with group.
 
 ### Viewing Groups
 
 * As a logged in user, I want to be able to view all my groups.
-  * When I'm on the `/expense/all` or any page:
+  * When I'm on the `/all` or any page:
     * I can view all groups on the left side.
       * So that I can read and interact with my groups.
 
