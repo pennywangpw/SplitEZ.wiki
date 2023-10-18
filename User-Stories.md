@@ -107,8 +107,36 @@
 
 ### Deleting Group
 
-* As a logged in user, I want to be able to delete my list by clicking a Delete button associated with the group anywhere that group appears.
+* As a logged in user, I want to be able to delete my group by clicking a Delete button associated with the group anywhere that group appears.
   * When I'm on the `/group/:groupid` pages:
     * I can click "Delete" to permanently delete a group I have made.
       * So that when I realize I don't need group and the expenses inside, I can easily remove it.
 
+## Friends
+
+### Add Friends
+
+* As a logged in user, I want to be able to add new friend.
+  * When I'm on the `/all` page or any page:
+    * I can click on the ADD icon to open a modal to add new friend.
+      * So that I could add new friends 
+
+### Viewing Friends 
+
+* As a logged in user, I want to be able to view all my friends.
+  * When I'm on the `/all` or any page:
+    * I can view all groups on the left side.
+      * So that I can read and interact with my friends.
+
+### Updating Friend
+* As a logged in user, I want to be able to edit my friend by clicking 'Edit' button next to friend name in friend detail.
+  * When I'm on the `/frined/:friendid` pages:
+    * I can click "Edit" button to make permanent changes to friend I have.
+      * So that I can update the name of the friend with a nickname (You can't change name of friends).
+
+### Deleting Friend
+
+* As a logged in user, I want to be able to delete my friend by clicking a Delete button associated with the friend anywhere that friend appears.
+  * When I'm on the `/frined/:friendid` pages:
+    * I can click "Delete" to permanently delete a friend I have made.
+      * I can remove a friend from my friend list without any change to associated expenses or groups.
