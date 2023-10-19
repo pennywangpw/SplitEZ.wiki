@@ -119,13 +119,14 @@
 * As a logged in user, I want to be able to add new friend.
   * When I'm on the `/all` page or any page:
     * I can click on the ADD icon to open a modal to add new friend.
-      * So that I could add new friends 
+      * So that I could add new friends by their email.
+      * If the friend you want to add is not registered in the system, you can't add them to your friend list.
 
 ### Viewing Friends 
 
 * As a logged in user, I want to be able to view all my friends.
   * When I'm on the `/all` or any page:
-    * I can view all groups on the left side.
+    * I can view all friends on the left side.
       * So that I can read and interact with my friends.
 
 ### Updating Friend
